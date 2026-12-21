@@ -2,3 +2,4 @@
 [2026-12-21] de.json, en.json: replaced outdated "§ 5 TMG" with "§ 5 DDG" (legal-notice.imprint-sub)
 [2026-12-21] logs/debug.log: created
 [2026-12-21] de.json, en.json: removed outdated reference to § 7 (1) TMG (legal-notice.liability-text)
+[2026-12-21] .htaccess: moved from src/ to public/ so it is included in the build output
