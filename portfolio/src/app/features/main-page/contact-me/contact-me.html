@@ -1,6 +1,6 @@
 <section class="contact" id="contact">
   <div class="contact__inner">
-    <div class="contact__content">
+    <div class="contact__content" appScrollReveal>
       <span class="contact__subtitle">{{ 'contact-area.sub-title' | translate }}</span>
       <h2 class="contact__title" [innerHTML]="'contact-area.main-title' | translate"></h2>
 
@@ -17,7 +17,7 @@
       </div>
     </div>
 
-    <div class="contact__form-wrapper">
+    <div class="contact__form-wrapper" appScrollReveal>
       @if (isSubmitted()) {
         <div class="modal-overlay">
           <div class="form__success-message">

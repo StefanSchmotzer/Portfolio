@@ -3,6 +3,7 @@ import { ReactiveFormsModule, FormBuilder, FormGroup, Validators } from '@angula
 import { TranslatePipe } from '@ngx-translate/core';
 import { RouterLink } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
+import { Reveal } from '@shared/reveal';
 
 /**
  * @description
@@ -12,7 +13,7 @@ import { HttpClient } from '@angular/common/http';
  */
 @Component({
   selector: 'app-contact-me',
-  imports: [RouterLink, ReactiveFormsModule, TranslatePipe],
+  imports: [RouterLink, ReactiveFormsModule, TranslatePipe, Reveal],
   templateUrl: './contact-me.html',
   styleUrl: './contact-me.scss',
 })

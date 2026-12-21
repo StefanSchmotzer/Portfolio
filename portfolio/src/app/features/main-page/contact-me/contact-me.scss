@@ -20,6 +20,7 @@ select:-webkit-autofill:focus {
   padding: clamp(6rem, 10vw, 12rem) 0;
   color: #ffffff;
   background-color: #1C1C1C;
+  overflow-x: clip;
 
   &__inner {
     @include mx.global_content_wrapper();
@@ -381,5 +382,22 @@ select:-webkit-autofill:focus {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .contact__content > *,
+  .contact__form-wrapper > .form {
+    transition: transform 0.9s ease-out, opacity 0.9s ease-out;
+  }
+
+  .contact__content:not(.is-revealed) > * {
+    opacity: 0;
+    transform: translateX(-100vw);
+  }
+
+  .contact__form-wrapper:not(.is-revealed) > .form {
+    opacity: 0;
+    transform: translateX(100vw);
   }
 }
