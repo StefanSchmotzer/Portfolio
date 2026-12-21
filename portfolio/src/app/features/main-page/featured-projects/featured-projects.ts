@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { Project } from '@core/interfaces/project';
 import { FeaturedProjectsDialog } from '../featured-projects-dialog/featured-projects-dialog';
 import { TranslatePipe } from '@ngx-translate/core';
+import { Reveal } from '@shared/reveal';
 
 /**
  * @description
@@ -11,7 +12,7 @@ import { TranslatePipe } from '@ngx-translate/core';
  */
 @Component({
   selector: 'app-featured-projects',
-  imports: [FeaturedProjectsDialog, TranslatePipe],
+  imports: [FeaturedProjectsDialog, TranslatePipe, Reveal],
   templateUrl: './featured-projects.html',
   styleUrl: './featured-projects.scss',
 })

@@ -2,7 +2,7 @@
   <div class="section_projects__inner">
     <div class="section_projects__content">
       
-      <div class="section_projects__header">
+      <div class="section_projects__header" appScrollReveal>
         <span class="section_projects__overbox_headline">{{ 'projects-showcase.sub-title' | translate }}</span>
         <h2 class="section_projects__headline">{{ 'projects-showcase.main-title' | translate }}</h2>
         <p class="section_projects__description">
@@ -10,7 +10,7 @@
         </p>
       </div>
 
-      <div class="section_projects__list" (mouseleave)="hoveredProject = null">
+      <div class="section_projects__list" appScrollReveal (mouseleave)="hoveredProject = null">
         @for (project of projects; track project.title) {
           
           <div class="project_item" 
