@@ -13,6 +13,15 @@ describe('FeaturedProjectsDialog', () => {
 
     fixture = TestBed.createComponent(FeaturedProjectsDialog);
     component = fixture.componentInstance;
+    fixture.componentRef.setInput('project', {
+      number: '01',
+      title: 'Test Project',
+      tech: ['Angular'],
+      description: 'Test description',
+      img: '',
+      github: '',
+      live: '',
+    });
     await fixture.whenStable();
   });
 
