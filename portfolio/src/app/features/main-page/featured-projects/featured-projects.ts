@@ -32,7 +32,7 @@ export class FeaturedProjects {
       description: 'projects-showcase.project-descriptions.el-pollo-loco',
       img: '/assets/featured-projects/el-pollo-loco.svg',
       github: 'https://github.com/StefanSchmotzer/El-Pollo-Loco',
-      live: 'http://elpolloloco.stefan-schmotzer.de/',
+      live: 'https://elpolloloco.stefan-schmotzer.de/',
     },
     {
       number: '02',
