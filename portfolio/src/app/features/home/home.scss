@@ -1,0 +1,14 @@
+@keyframes headerFadeIn {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  app-header {
+    display: block;
+    position: relative;
+    z-index: 50;
+    animation: headerFadeIn 0.8s ease-out 1.4s backwards;
+  }
+}

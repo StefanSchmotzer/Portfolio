@@ -465,3 +465,38 @@
     transform: translateX(0) rotate(0);
   }
 }
+
+@keyframes heroFadeIn {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes heroRiseIn {
+  from {
+    opacity: 0;
+    translate: 0 3rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero__name {
+    animation: heroRiseIn 0.9s ease-out 0.2s backwards;
+  }
+
+  .hero__job {
+    animation: heroFadeIn 0.8s ease-out 0.7s backwards;
+  }
+
+  .hero__buttons_wrapper {
+    animation: heroRiseIn 0.8s ease-out 1s backwards;
+  }
+
+  .hero__side {
+    animation: heroFadeIn 0.8s ease-out 1.4s backwards;
+  }
+
+  .hero__slider {
+    animation: heroRiseIn 0.9s ease-out 1.4s backwards;
+  }
+}
