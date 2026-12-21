@@ -28,7 +28,26 @@
 
               <div class="feedback-card__meta">
                 <span class="feedback-card__divider" aria-hidden="true"></span>
-                <span class="feedback-card__credits">{{ entry.name }}</span>
+                <p class="feedback-card__author">
+                  @if (entry.linkedin) {
+                    <a
+                      class="feedback-card__credits feedback-card__credits--link"
+                      [href]="entry.linkedin"
+                      [attr.tabindex]="i === activeIndex ? null : -1"
+                      [attr.aria-label]="entry.name + ' – LinkedIn'"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      {{ entry.name }}
+                      <img class="feedback-card__linkedin-icon" src="assets/hero-assets/LinkedIn.svg" alt="" />
+                    </a>
+                  } @else {
+                    <span class="feedback-card__credits">{{ entry.name }}</span>
+                  }
+                  @if (entry.role) {
+                    <span class="feedback-card__role">{{ entry.role }}</span>
+                  }
+                </p>
               </div>
             </div>
           }

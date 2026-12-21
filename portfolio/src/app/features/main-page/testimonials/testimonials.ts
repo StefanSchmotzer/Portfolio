@@ -11,6 +11,10 @@ interface Testimonial {
   text: string;
   /** The name of the person providing the testimonial. */
   name: string;
+  /** Optional URL of the author's LinkedIn profile. */
+  linkedin?: string;
+  /** Optional job title of the author. */
+  role?: string;
 }
 
 /**

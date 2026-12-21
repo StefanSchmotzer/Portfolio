@@ -43,15 +43,21 @@
     "testimonials": [
       {
         "name": "Neelima rani Bhupati",
+        "linkedin": "https://www.linkedin.com/in/neelima-bhupati/",
+        "role": "Frontend Developer",
         "text": "I appreciate Stefan’s creative approach to web design. He builds clean, attractive websites with concise, readable code and an organized structure. He’s also an encouraging, approachable teammate who’s always willing to help. Any team would be lucky to have him."
       },
       {
-        "name": "Martina Musterfrau",
-        "text": "Stefan ensured that this sample text is outstanding during our web development project."
+        "name": "Naiba Radshabov",
+        "linkedin": "https://www.linkedin.com/in/naibamirzayeva/",
+        "role": "Fullstack Developer",
+        "text": "Working with Stefan was a very pleasant and enriching experience. He works diligently, reliably, and with great dedication. I particularly appreciated his helpfulness: he was always ready to support the team and take on responsibility. A fantastic colleague—I would be happy to work with him again anytime!"
       },
       {
-        "name": "Paul Platzhalter",
-        "text": "Working with Stefan on the sample project was a placeholder experience"
+        "name": "Patrick Wagner",
+        "linkedin": "https://www.linkedin.com/in/patrickwagnerdev/",
+        "role": "Frontend Developer",
+        "text": "Working with Stefan was a real pleasure. He brings modern ideas and approaches to programming and is always deeply committed to his work. It’s clear that he values ​​high-quality results while still keeping a close eye on the timeline. On a personal level, too, the collaboration was always smooth and easygoing, thanks to his friendly nature and pleasant communication style. I would gladly work with him again anytime!"
       }
     ]
   },
