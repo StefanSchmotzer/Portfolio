@@ -33,7 +33,11 @@
     "main-title": "Meine Projekte",
     "description-text": "Eine Auswahl meiner Fullstack-Projekte, von Frontend & APIs bis zum Cloud-Deployment.",
     "dialog-subtitle": "Was ist das für ein Projekt?",
-    "description": "Ein Kanban-basierter Task-Manager: Aufgaben lassen sich per Drag & Drop organisieren, Kategorien zuweisen und Teammitgliedern zuordnen.",
+    "project-descriptions": {
+      "el-pollo-loco": "Ein objektorientiert programmiertes Jump-and-Run-Spiel mit Wurfaktionen. Hilf Pepe, Münzen und Tabasco-Salsa zu finden, um gegen die verrückte Henne zu kämpfen.",
+      "join": "Ein Kanban-basierter Task-Manager, entstanden als Gruppenprojekt. Aufgaben lassen sich mit Priorität, Subtasks und Fälligkeitsdatum anlegen, per Drag & Drop verschieben und Kontakten zuweisen. Mit dem Gast-Login kannst du Join direkt ausprobieren.",
+      "coming-soon": "Mehr kann ich über dieses Projekt noch nicht verraten, aber es kommt bald."
+    },
     "dialog-btn-github": "GitHub",
     "dialog-btn-live": "Live Test",
     "dialog-btn-next": "Nächstes Projekt →"

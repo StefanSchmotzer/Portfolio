@@ -7,3 +7,5 @@
 [2026-12-21] testimonials.ts, testimonials.html, testimonials.scss: author name links to LinkedIn profile with icon (optional linkedin field)
 [2026-12-21] de.json, en.json: removed placeholder testimonial (Paul Platzhalter)
 [2026-12-21] de.json, en.json, testimonials.ts, testimonials.html, testimonials.scss: added job title (role) below the author name
+[2026-12-21] featured-projects.ts: renamed 'probably Join' to 'Join', added GitHub and live links, updated description
+[2026-12-21] de.json, en.json, featured-projects.ts, featured-projects-dialog.html: moved project descriptions into translations, fixed typo in third project title

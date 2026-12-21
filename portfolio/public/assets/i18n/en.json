@@ -33,7 +33,11 @@
     "main-title": "Featured Projects",
     "description-text": "Explore a selection of my fullstack work, from modern frontends and APIs to cloud deployments.",
     "dialog-subtitle": "What is this project about?",
-    "description": "Task manager inspired by the Kanban System. Create and organize tasks using drag and drop functions, assign users and categories.",
+    "project-descriptions": {
+      "el-pollo-loco": "Jump, run and throw game based on an object-oriented approach. Help Pepe find coins and tabasco salsa to fight against the crazy hen.",
+      "join": "Kanban-based task manager built as a group project. Create tasks with priorities, subtasks and due dates, move them via drag and drop and assign them to contacts. Try it out directly with the guest login.",
+      "coming-soon": "I can't tell you more about this project at the moment, but it's coming soon."
+    },
     "dialog-btn-github": "GitHub",
     "dialog-btn-live": "Live Test",
     "dialog-btn-next": "Next project →"
