@@ -46,7 +46,7 @@ export class FeaturedProjects {
     {
       number: '03',
       title: 'something is coming...',
-      tech: ['???', '???', '???', '???'],
+      tech: [],
       description: 'projects-showcase.project-descriptions.coming-soon',
       img: '/assets/featured-projects/something-is-comming.png',
       github: '',

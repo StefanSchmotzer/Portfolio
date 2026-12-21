@@ -21,3 +21,6 @@
 [2026-12-21] hero-section.scss, home.scss: added intro animation on page load (name first, then job title, buttons, side bars with header, ticker)
 [2026-12-21] hero-section.scss, home.scss: shortened intro animation (job title overlaps with name, ticker starts together with header)
 [2026-12-21] contact-me.ts, contact-me.html, contact-me.scss: added scroll reveal animation (text from left, form from right)
+[2026-12-21] featured-projects.ts: removed placeholder technologies (???) from the third project
+[2026-12-21] skills-section.html: moved Scrum from the growth mindset tooltip to the skill grid
+[2026-12-21] skills-section.scss: centered the growth mindset tooltip and let its icons wrap on small screens
