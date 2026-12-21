@@ -13,3 +13,4 @@
 [2026-12-21] about-me.scss: added scroll-driven animations (image from left, info box from right, sub-title fade-in), overflow-x hidden -> clip
 [2026-12-21] about-me.scss: scroll animations start later (adjusted animation-range)
 [2026-12-21] reveal.ts (new), about-me.ts, about-me.html, about-me.scss: replaced scroll-driven animation with a one-time reveal animation from outside the screen
+[2026-12-21] skills-section.ts, skills-section.html, skills-section.scss: added one-time scroll reveal animation (info box from left, skill grid from right)

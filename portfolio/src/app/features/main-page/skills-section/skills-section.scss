@@ -417,3 +417,25 @@
     }
   }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .section_skills__infobox,
+  .section_skills__grid,
+  .section_skills__overbox {
+    transition: transform 0.9s ease-out, opacity 0.9s ease-out;
+  }
+
+  :not(.is-revealed) > .section_skills__infobox {
+    opacity: 0;
+    transform: translateX(-100vw);
+  }
+
+  :not(.is-revealed) > .section_skills__grid {
+    opacity: 0;
+    transform: translateX(100vw);
+  }
+
+  :not(.is-revealed) > .section_skills__overbox {
+    opacity: 0;
+  }
+}
