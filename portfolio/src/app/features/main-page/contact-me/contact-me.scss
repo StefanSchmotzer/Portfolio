@@ -272,10 +272,11 @@ select:-webkit-autofill:focus {
     z-index: 10;
     display: inline-block;
 
-    &:hover {
-      color: #ffffff;
+    &:hover,
+    &:focus-visible {
+      color: #3dcfb6;
       text-decoration: underline;
-      text-decoration-color: #80bbff;
+      text-decoration-color: #ffca1b;
       text-decoration-thickness: 1.5px;
       text-underline-offset: 6px;
     }
