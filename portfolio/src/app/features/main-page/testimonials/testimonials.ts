@@ -1,5 +1,6 @@
 import { Component, OnInit, OnDestroy } from '@angular/core';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
+import { Reveal } from '@shared/reveal';
 import { Subscription } from 'rxjs';
 
 /**
@@ -27,7 +28,7 @@ interface Testimonial {
 @Component({
   selector: 'app-testimonials',
   standalone: true,
-  imports: [TranslatePipe],
+  imports: [TranslatePipe, Reveal],
   templateUrl: './testimonials.html',
   styleUrl: './testimonials.scss',
 })

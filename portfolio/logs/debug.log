@@ -16,3 +16,7 @@
 [2026-12-21] skills-section.ts, skills-section.html, skills-section.scss: added one-time scroll reveal animation (info box from left, skill grid from right)
 [2026-12-21] featured-projects.ts, featured-projects.html, featured-projects.scss: added scroll reveal animation (header fade-in, project rows rise one after another)
 [2026-12-21] contact-me.scss: privacy policy link turns green with yellow underline on hover and keyboard focus
+[2026-12-21] testimonials.ts, testimonials.html, testimonials.scss: added scroll reveal animation (carousel fades in and rises)
+[2026-12-21] testimonials.scss: extended scroll reveal duration from 0.9s to 1.4s
+[2026-12-21] hero-section.scss, home.scss: added intro animation on page load (name first, then job title, buttons, side bars with header, ticker)
+[2026-12-21] hero-section.scss, home.scss: shortened intro animation (job title overlaps with name, ticker starts together with header)
