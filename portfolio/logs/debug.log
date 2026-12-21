@@ -1,0 +1,4 @@
+[2026-12-21] legal-notice.html: replaced email s-schmotzer@t-online.de with info@stefan-schmotzer.de
+[2026-12-21] de.json, en.json: replaced outdated "§ 5 TMG" with "§ 5 DDG" (legal-notice.imprint-sub)
+[2026-12-21] logs/debug.log: created
+[2026-12-21] de.json, en.json: removed outdated reference to § 7 (1) TMG (legal-notice.liability-text)
