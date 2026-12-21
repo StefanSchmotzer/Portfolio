@@ -388,7 +388,7 @@ select:-webkit-autofill:focus {
 @media (prefers-reduced-motion: no-preference) {
   .contact__content > *,
   .contact__form-wrapper > .form {
-    transition: transform 0.9s ease-out, opacity 0.9s ease-out;
+    transition: transform 1.1s cubic-bezier(0.22, 0.61, 0.36, 1), opacity 0.9s ease-out;
   }
 
   .contact__content:not(.is-revealed) > * {

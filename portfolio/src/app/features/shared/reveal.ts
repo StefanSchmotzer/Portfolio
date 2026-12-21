@@ -20,7 +20,7 @@ export class Reveal implements OnInit, OnDestroy {
     }
     this.revealObserver = new IntersectionObserver(
       (entries) => this.revealOnEntry(entries),
-      { rootMargin: '0px 0px -25% 0px' },
+      { rootMargin: '0px' },
     );
     this.revealObserver.observe(this.hostElement.nativeElement);
   }

@@ -481,22 +481,29 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .hero__name {
-    animation: heroRiseIn 0.9s ease-out 0.2s backwards;
+    animation: heroRiseIn 1.1s ease-out 0.2s backwards;
   }
 
   .hero__job {
-    animation: heroFadeIn 0.8s ease-out 0.7s backwards;
+    animation: heroFadeIn 0.7s ease-out 0.8s backwards;
   }
 
   .hero__buttons_wrapper {
-    animation: heroRiseIn 0.8s ease-out 1s backwards;
+    animation: heroRiseIn 0.7s ease-out 1s backwards;
   }
 
   .hero__side {
-    animation: heroFadeIn 0.8s ease-out 1.4s backwards;
+    animation: heroFadeIn 0.8s ease-out 1.2s backwards;
   }
 
   .hero__slider {
-    animation: heroRiseIn 0.9s ease-out 1.4s backwards;
+    animation: heroRiseIn 0.8s ease-out 1.2s backwards;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__track,
+  .hero__scroll-arrow {
+    animation: none;
   }
 }
