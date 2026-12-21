@@ -26,12 +26,16 @@
           </div>
 
           <div class="project-dialog__actions">
-            <a [href]="project.github" target="_blank" class="project-btn">
-              {{ 'projects-showcase.dialog-btn-github' | translate }}
-            </a>
-            <a [href]="project.live" target="_blank" class="project-btn">
-              {{ 'projects-showcase.dialog-btn-live' | translate }}
-            </a>
+            @if (project.github) {
+              <a [href]="project.github" target="_blank" class="project-btn">
+                {{ 'projects-showcase.dialog-btn-github' | translate }}
+              </a>
+            }
+            @if (project.live) {
+              <a [href]="project.live" target="_blank" class="project-btn">
+                {{ 'projects-showcase.dialog-btn-live' | translate }}
+              </a>
+            }
           </div>
         </div>
 

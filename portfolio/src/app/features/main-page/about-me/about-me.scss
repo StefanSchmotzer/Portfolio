@@ -4,7 +4,7 @@
   color: #ffffff;
   font-family: 'Fira Code', monospace;
   background-color: #1C1C1C;
-  overflow-x: hidden;
+  overflow-x: clip;
   padding: 8rem 0;
 
   @media (max-width: 768px) {
@@ -255,5 +255,27 @@
       width: 2.4rem;
       height: 2.4rem;
     }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .section_about_me__img,
+  .section_about_me__infobox,
+  .section_about_me__overbox {
+    transition: transform 0.9s ease-out, opacity 0.9s ease-out;
+  }
+
+  :not(.is-revealed) > .section_about_me__img {
+    opacity: 0;
+    transform: translateX(-100vw);
+  }
+
+  :not(.is-revealed) > .section_about_me__infobox {
+    opacity: 0;
+    transform: translateX(100vw);
+  }
+
+  :not(.is-revealed) > .section_about_me__overbox {
+    opacity: 0;
   }
 }
